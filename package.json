@@ -1,0 +1,17 @@
+{
+  "name": "connected-tablet-help",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static informational resource about low-income tablet assistance and Lifeline eligibility.",
+  "scripts": {
+    "build": "echo \"Static site ready for Vercel\"",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "lifeline",
+    "tablet assistance",
+    "low-income internet",
+    "static-site"
+  ],
+  "license": "UNLICENSED"
+}
